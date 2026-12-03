@@ -14,7 +14,7 @@ const products = [
   },
   {
     id: 2,
-    name: "Smart Watch",
+    name: "Classical Watch",
     price: 44499,
     category: "Electronics",
     image:

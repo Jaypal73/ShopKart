@@ -10,7 +10,7 @@ function OrderConfirmation({ order }) {
 
   return (
     <div className="order-confirmation">
-      <h1>Order Placed Successfully!</h1>
+      <h1>Order Placed<br></br>Successfully!</h1>
 
       <p>Thank you for shopping with ShopKart.</p>
 

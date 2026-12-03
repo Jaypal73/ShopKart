@@ -11,6 +11,7 @@
 .order-confirmation h1 {
   color: #16a34a;
   margin-bottom: 15px;
+  font-size: 25px;
 }
 
 .order-confirmation p {
@@ -46,4 +47,5 @@
   cursor: pointer;
   transition: background 0.3s ease;
 }
+
 
