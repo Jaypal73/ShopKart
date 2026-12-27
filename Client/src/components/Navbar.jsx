@@ -3,7 +3,16 @@ import Search from "./Search";
 import "./Navbar.css";
 import { Link } from "react-router-dom";
 
-function Navbar({ cartCount, user, onLoginClick, onLogout, onProfileClick, onCartClick, search, setSearch }) {
+function Navbar({
+  cartCount,
+  user,
+  onLoginClick,
+  onLogout,
+  onProfileClick,
+  onCartClick,
+  search,
+  setSearch
+}) {
   return (
     <nav className="navbar">
       <div className="logo">
@@ -18,27 +27,30 @@ function Navbar({ cartCount, user, onLoginClick, onLogout, onProfileClick, onCar
         <a href="#">Trending</a>
         <a href="#">Support Us</a>
 
-        <button onClick={onCartClick}>
+        <button className="nav-action" onClick={onCartClick}>
           Cart ({cartCount}) 🛒
         </button>
 
         {user ? (
           <>
-          <Link to="/my-orders">My Orders</Link>
+            <Link to="/my-orders">My Orders</Link>
 
-          <button onClick={onProfileClick}>
-            <span className="material-symbols-outlined">
-              account_circle
-            </span>
-          </button>
+            <button
+              className="nav-action profile-btn"
+              onClick={onProfileClick}
+              title="Profile"
+            >
+              <span className="material-symbols-outlined">
+                account_circle
+              </span>
+            </button>
 
-
-            <button onClick={onLogout}>
+            <button className="nav-action" onClick={onLogout}>
               Logout
             </button>
           </>
         ) : (
-          <button onClick={onLoginClick}>
+          <button className="nav-action" onClick={onLoginClick}>
             Login
           </button>
         )}
@@ -48,4 +60,3 @@ function Navbar({ cartCount, user, onLoginClick, onLogout, onProfileClick, onCar
 }
 
 export default Navbar;
-
